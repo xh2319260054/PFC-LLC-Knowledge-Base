@@ -1,0 +1,9 @@
+# Local-only original materials and credentials
+references/originals/
+*.slxc
+slprj/
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db

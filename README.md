@@ -1,44 +1,35 @@
 # PFC + LLC 电源研发知识库
 
-> 采用 Git + Markdown + Typora 管理的电力电子学习与工程设计项目。
+版本：V1.0 · 2026-12-10
 
-## 项目目标
+**阅读入口：Markdown（Typora）为主，离线 HTML 工具为辅。** 这里是经过整理的工程笔记，不是逐字聊天备份，也不是已经验收的量产设计。
 
-将课程口播稿、AI 摘要、硬件设计报告、Mathcad 计算书及独立理论校核，整理为可追溯、可迭代的 PFC + LLC 工程知识库。
+## 开始阅读
 
-## 当前进度
-
-- LLC-01：LC 谐振原理与仿真（资料已收集）
-- LLC-02：ZVS/ZCS 软开关与变压器等效模型（资料已收集）
-- LLC-03：全桥 LLC 工作模态（资料已收集）
-- LLC-04：Simulink 开环模型与三种频率工况（资料已收集）
-- LLC-05：FHA 基波近似与增益推导（资料已收集）
-- LLC-06：恒压/恒流闭环调频仿真（资料已收集）
-
-以上仅为**资料收集状态**，不表示原始仿真文件已经复现或工程计算已经全部校核。
-
-## 知识库维护原则
-
-1. **Markdown 为主要内容格式**，方便 Typora 离线阅读和 Git 差异比较。
-2. 独立 HTML 用于需要交互的增益曲线、计算器及可视化工具。
-3. 分清课程原文、AI 转写纠错、设计报告原始参数、独立推导和待验证问题。
-4. 公式、参数应标注来源、单位、适用条件；对冲突数据不擅自覆盖。
-5. 原始课程资料和第三方报告应先确认版权及分享范围，默认保留在私有仓库中。
-6. 修改已有资料优先使用分支和 Pull Request，避免覆盖未经审查的内容。
+| 章节 | 内容 |
+|---|---|
+| [项目交接](PROJECT_CONTEXT.md) | 新对话首先阅读；目标、参数、进度、下一步 |
+| [LLC-01](docs/llc/01-lc-resonance.md) | LC 串联谐振、全桥方波激励 |
+| [LLC-02](docs/llc/02-soft-switching.md) | MOSFET 寄生参数、ZVS/ZCS、变压器模型 |
+| [LLC-03](docs/llc/03-operating-modes.md) | 全桥 LLC 拓扑、双谐振频率、工作模态 |
+| [LLC-04](docs/llc/04-open-loop-simulation.md) | Simulink Model 9、40/50/150 kHz 验证 |
+| [LLC-05](docs/llc/05-fha-gain.md) | FHA 基波近似、等效负载、增益公式 |
+| [LLC-06](docs/llc/06-closed-loop.md) | Model 11、恒压恒流、VCO、PI、死区 |
+| [PFC 基础与工程参数](docs/pfc/01-boost-pfc.md) | 设计报告及计算书导读（课程尚未完整归档） |
+| [整机参数与原始计算书](calculations/design-parameters.md) | 理论值、原书保存值、实际硬件配置分开 |
+| [工程纠错与待验证问题](docs/engineering-review.md) | 原始公式错误及核查计划 |
+| [参考资料索引](references/README.md) | 原始资料名称及出处 |
+| [离线工具](tools/llc-lab.html) | 谐振参数、增益曲线、ZVS 死区估算 |
+| [维护规范](AGENTS.md) · [更新记录](CHANGELOG.md) | 后续追加章节的统一规则 |
 
 ## 本地使用
 
-```bash
-git clone https://github.com/xh2319260054/PFC-LLC-Knowledge-Base.git
-cd PFC-LLC-Knowledge-Base
-git pull
-```
+首次：git clone https://github.com/xh2319260054/PFC-LLC-Knowledge-Base.git
 
-使用 Typora 打开仓库中的 Markdown 文件即可阅读。后续将逐章加入经过校核的课程笔记、参数表和交互工具。
+已克隆：在仓库目录执行 git pull --ff-only。用 Typora 打开 README.md；数学公式开启 Typora 的数学公式支持。浏览器直接打开 index.html 或 tools/llc-lab.html，不需要服务器。
 
-## 下一阶段
+## 范围与限制
 
-- 按 LLC-01 至 LLC-06 建立标准章节；
-- 整理 PFC 与 LLC 设计计算书的参数索引；
-- 建立 `PROJECT_CONTEXT.md`、`AGENTS.md` 和 `CHANGELOG.md`；
-- 根据经核查的原始资料逐步补充 SVG 电路图、仿真结果及工程纠错。
+本版归档 LLC 基础六讲、PFC 报告和计算书的概要、已识别的问题及核心计算器。原始第三方报告、计算书、截图和完整口播未复制到仓库；保留于原项目或本地。没有原始 .slx，课程波形与响应为老师演示的转述，独立复现待完成。高压母线具有危险电压，实际设计需由具备资质人员验证。仓库为私有，避免未经授权传播原始资料。
+
+后续每个技术模块可在 PFC+LLC 项目中新开聊天。让 AI 先读取 PROJECT_CONTEXT.md 和 AGENTS.md，不依赖老聊天完整加载。
