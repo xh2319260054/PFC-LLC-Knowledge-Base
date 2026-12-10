@@ -25,3 +25,9 @@
 - [New England Wire Technologies Litz Wire brochure](https://newenglandwire.com/wp-content/uploads/2017/12/NE-Wire-Litz-Wire-Brochure-2024.pdf)：第2页利兹线构造及高频用途，已核对页面图像。
 
 参见 [LLC-09](../docs/llc/09-transformer-design-1.md)。项目确切磁材/骨架规格、法拉电容订货型号与线材绝缘认证仍待取得；不上传厂商原件。
+
+## V1.7 绕制与打样
+
+- LLC-12 用户提供的完整口播和摘要截图：讲师绕制规格与原书有180/200股差异，原始变压器绕制规格书、骨架/理线图和PCB未获。
+- 已核对硬件设计报告Rev1.0 §5.3、§6.2.1图6.8相关内容；TA1主变、LA3谐振电感，当前图像分辨率不足以核对针脚与极性。
+- [IEC 60085:2004 热分类表公开预览](https://standards.theiteh.com/catalog/standards/iec/4bf9e47a-9ec6-4a56-a033-5f2011b1a319/iec-60085-2004)：仅用于核实传统F=155°C、H=180°C对应数值，不确定本产品适用标准版本及整机绝缘要求。
