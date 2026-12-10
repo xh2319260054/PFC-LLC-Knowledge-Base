@@ -166,3 +166,5 @@ $$\delta=\sqrt{\frac{\rho}{\pi f\mu}}.$$
 - [R3] [New England Wire Technologies, Litz Wire brochure](https://newenglandwire.com/wp-content/uploads/2017/12/NE-Wire-Litz-Wire-Brochure-2024.pdf)，第2页，逐股绝缘与外层丝包定义，已核对页面图像。
 
 厂商资料均仅链接和必要参数摘录，未上传第三方原件。参见 [参考资料索引](../../references/README.md)。
+
+下一节：[LLC-10 变压器设计（二）](10-transformer-design-2.md)，伏秒、匝数、磁密、绕组股数及窗口预习。
