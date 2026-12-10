@@ -17,3 +17,11 @@
 - PFC主功率计算书.xmcd SHA-256：abf45c4545b7e2c55d694536ce9faa1badc3f468b96a4845435b2a232b9611f6
 
 本版通过 XML 查看定义、保存结果和部分具体公式；未运行 Mathcad。早期课程原图和口播未全部逐帧复查。PFC 课程顺序需用户后续提供资料确认。
+
+## V1.3 厂商资料核查（与课程原始资料区分）
+
+- [TDK Mn-Zn Ferrite 材料特性手册，2026-04-20](https://product.tdk.com/en/system/files/dam/doc/product/ferrite/ferrite/ferrite-core/catalog/ferrite_material_characteristics_en.pdf)：第3、6页磁材总览与温度曲线，按相同测试条件比较，已核对页面图表。
+- [TDK B3264*H 谐振薄膜电容数据手册，2026-06](https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/ds/mmkp_b32641h_b32643h.pdf)：参考选型字段，不是项目法拉料号；文本已读，部分页面图像未加载。
+- [New England Wire Technologies Litz Wire brochure](https://newenglandwire.com/wp-content/uploads/2017/12/NE-Wire-Litz-Wire-Brochure-2024.pdf)：第2页利兹线构造及高频用途，已核对页面图像。
+
+参见 [LLC-09](../docs/llc/09-transformer-design-1.md)。项目确切磁材/骨架规格、法拉电容订货型号与线材绝缘认证仍待取得；不上传厂商原件。
